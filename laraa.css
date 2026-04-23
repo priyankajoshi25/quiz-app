@@ -1,0 +1,81 @@
+body{
+    background:rgb(249, 248, 248);
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.main-container{
+    width:700px;
+    background:#111;
+    border:3px solid skyblue;
+    padding:50px;
+   
+    border-radius:15px;
+    text-align:center;
+}
+
+h1{
+    color:rgb(247, 248, 249);
+    margin-bottom:40px;
+}
+
+.quiz-select{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;   /* More distance */
+    margin-bottom:50px;
+}
+
+.small-box{
+    width:30%;
+    background:black;
+    border:2px solid skyblue;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 0 15px skyblue;
+}
+
+.small-box h2{
+    color:skyblue;
+}
+
+.small-box button{
+    margin-top:15px;
+    padding:12px;
+    width:100%;
+    background:skyblue;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.small-box button:hover{
+    background:white;
+}
+
+.quiz-box{
+    display:none;
+    background:black;
+    border:2px solid skyblue;
+    padding:25px;
+    border-radius:12px;
+    color:skyblue;
+}
+
+.option-btn{
+    display:block;
+    width:100%;
+    margin:10px 0;
+    padding:10px;
+    background:skyblue;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.option-btn:hover{
+    background:white;
+}
